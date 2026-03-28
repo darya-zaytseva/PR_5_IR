@@ -1,0 +1,10 @@
+2026-03-24 12:39:55 [main] INFO  Запуск системы... Проверка ресурсов.
+2026-03-24 12:39:55 [Downloader-Manager] INFO  Чтение списка задач из: C:\Users\MSI 2024\IdeaProjects\Pr5is\inFile.txt
+2026-03-24 12:39:55 [pool-2-thread-4] INFO  Файл скачан: images/image_2.jpg
+2026-03-24 12:39:55 [pool-2-thread-2] INFO  Файл скачан: images/image_1.png
+2026-03-24 12:39:57 [pool-2-thread-4] INFO  Файл скачан: images/image_3.png
+2026-03-24 12:39:58 [pool-2-thread-1] INFO  Файл скачан: music/track_1.mp3
+2026-03-24 12:40:03 [pool-2-thread-3] INFO  Файл скачан: music/track_2.mp3
+2026-03-24 12:40:06 [pool-2-thread-5] INFO  Файл скачан: music/track_3.mp3
+2026-03-24 12:40:06 [Downloader-Manager] INFO  === ВСЕ ЗАГРУЗКИ ЗАВЕРШЕНЫ ===
+2026-03-24 12:40:37 [main] INFO  Приложение закрыто.
